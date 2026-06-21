@@ -1,6 +1,6 @@
 # Tic Tac Toe 🎮
 
-**Live Demo:** [your-site-name.netlify.app](https://tic-tac-toe-game-by-asma.netlify.app/)
+**Live Demo:** [tic-tac-toe-game-by-asma.netlify.app/](https://tic-tac-toe-game-by-asma.netlify.app/)
 
 Neon Blue Tic Tac Toe game where players challenge an AI opponent in an interactive and responsive gaming experience. Built with HTML, CSS, and JavaScript, it features a sleek neon-blue interface, smooth gameplay, and a modern design optimized for both desktop and mobile devices.
 
