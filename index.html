@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Tic Tac Toe</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+  <div class="card" role="application">
+    <header>
+      <h1><span class="brand-dot" aria-hidden="true"></span> Tic Tac Toe</h1>
+
+      <div class="controls" role="region" aria-label="controls">
+        <!-- Sound toggle -->
+        <button id="soundToggle" class="control-btn" aria-pressed="true" title="Toggle sound">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M11 5v14l-6-6H3V11h2l6-6z" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span class="control-label">Sound</span>
+        </button>
+
+        <!-- Restart icon -->
+        <button id="restartBtn" class="icon-btn" title="Restart game" aria-label="Restart game">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 8v6h-6" stroke="var(--neon)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 12a8 8 0 1 0 4-6.9" stroke="var(--neon)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <div class="main">
+      <section>
+        <div id="board" class="board" role="grid" aria-label="Tic Tac Toe board"></div>
+        <div class="status" id="statusText">Your turn | You are X</div>
+      </section>
+
+      <aside class="sidebar" aria-label="sidebar">
+        <div class="scores" aria-live="polite">
+          <div class="score-row">You <span id="scorePlayer">0</span></div>
+          <div class="score-row">Computer <span id="scoreComputer">0</span></div>
+          <div class="score-row">Draws <span id="scoreDraw">0</span></div>
+        </div>
+
+        <div class="scores options-panel">
+          <div class="options-title">Options</div>
+          <div class="options-controls">
+            <label class="sound-label">
+              <input id="soundCheckbox" type="checkbox" checked>
+              <span>Sound</span>
+            </label>
+
+            <div class="custom-select" id="difficultySelect">
+              <button class="select-trigger" type="button">
+                <span class="selected-label">Level</span>
+              </button>
+              <ul class="select-options">
+                <li class="option" data-value="easy">Easy</li>
+                <li class="option selected" data-value="smart">Smart</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+      </aside>
+    </div>
+  </div>
+
+  <!-- Sounds -->
+  <audio id="clickSound" src="https://actions.google.com/sounds/v1/cartoon/pop.ogg" preload="auto"></audio>
+  <audio id="winSound" src="https://actions.google.com/sounds/v1/cartoon/clang_and_wobble.ogg" preload="auto"></audio>
+  <audio id="loseSound" src="https://actions.google.com/sounds/v1/human/applause.ogg" preload="auto"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
